@@ -1,0 +1,13 @@
+# Timestamped backups created by arch-auto-setup.sh
+*.bak.*
+
+# Runtime logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
